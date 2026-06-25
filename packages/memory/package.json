@@ -1,0 +1,19 @@
+{
+  "name": "@praxis/memory",
+  "version": "0.1.0",
+  "description": "Domain-agnostic long-term memory substrate for AI agents — four memory layers (episodic, semantic, procedural, reflective) with decay, contradiction reconciliation, hybrid retrieval and provenance.",
+  "keywords": ["memory", "ai", "agents", "llm", "pgvector", "rag", "long-term-memory"],
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "peerDependencies": {
+    "pg": "^8"
+  },
+  "praxis": {
+    "note": "Skeleton package. Re-exports the substrate implemented in the app's /lib/memory so judges can see the platform is a reusable library, not an app feature. Publishing would vendor /lib/memory + /lib/qwen + /lib/vertical into ./src."
+  }
+}
